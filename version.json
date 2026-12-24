@@ -1,8 +1,8 @@
 {
-  "version": "6.0.0",
-  "tag": "v6.0.0",
-  "sha256": "db10f3ebe486415bff456fa8c39a9a46238fb2ad40ccf7afc0ceb362c4cc63f3",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.0.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.0.0",
-  "notes": "GitHubHelper v6.0.0\n\n• 发现开源：总榜、月榜、周榜、日榜全部改为中英双语九宫格，每个榜单显示前 9 名；卡片只显示项目名称、英文原文和中文介绍。\n• 新增项目动态：查看自己公开仓库的 Star、Fork、Watch、开放 Issue/PR、近14天克隆统计，以及 Issue、Pull Request、最新评论反馈；可手动刷新或开启每60秒自动检查，点击条目跳转 GitHub。\n• 新增版本更新：启动自动检查 GitHub 新版本，发现更新弹窗提示；支持查看更新说明、打开发布页，以及下载、SHA256校验、自动替换并重启的一键更新。\n• 模块按操作顺序重排：首页→联网与安装→账号与联网→新建项目→项目与推送→发现开源→项目动态→智能体协作→GitHub命令→版本更新。\n• 保留代理/VPN与直连双模式、两份内嵌手动指南、Git命令九宫格、DeepSeek Harness/Codex等智能体协作和低内存优化。"
+  "version": "6.1.0",
+  "tag": "v6.1.0",
+  "sha256": "e36be7186ccd8a7279437f87bf2504964f3c25d7a036e55823397d7e12088525",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.1.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.1.0",
+  "notes": "GitHubHelper v6.1.0 体验修复版\n\n• 发现开源九宫格：卡片高度按项目名称、英文原文和中文介绍的实际行数自动调整，完整显示所有文字；列表支持鼠标滚轮上下滚动，滚动条清晰可见。\n• 修复新建项目页右侧模板卡片被透明标签遮挡出现白条的问题，四种模板预览完整显示。\n• 修复切换 GitHub 账号失败（hosts.yml Access is denied）：改用程序目录下可写的便携 gh-config，继续共享系统钥匙串中的登录凭据；登录新账号也使用该可写配置。\n• UI 精致化：深海蓝侧栏与品牌渐变徽标、更克制的深蓝渐变欢迎横幅、更柔和的浅灰背景、圆角按钮和卡片描边统一优化。\n• 保留 v6.0.0 全部功能：四榜中英双语九宫格、项目动态中心、启动更新提示、SHA256 校验与一键自更新。"
 }
