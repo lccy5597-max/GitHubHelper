@@ -1,8 +1,8 @@
 {
-  "version": "6.1.0",
-  "tag": "v6.1.0",
-  "sha256": "e36be7186ccd8a7279437f87bf2504964f3c25d7a036e55823397d7e12088525",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.1.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.1.0",
-  "notes": "GitHubHelper v6.1.0 体验修复版\n\n• 发现开源九宫格：卡片高度按项目名称、英文原文和中文介绍的实际行数自动调整，完整显示所有文字；列表支持鼠标滚轮上下滚动，滚动条清晰可见。\n• 修复新建项目页右侧模板卡片被透明标签遮挡出现白条的问题，四种模板预览完整显示。\n• 修复切换 GitHub 账号失败（hosts.yml Access is denied）：改用程序目录下可写的便携 gh-config，继续共享系统钥匙串中的登录凭据；登录新账号也使用该可写配置。\n• UI 精致化：深海蓝侧栏与品牌渐变徽标、更克制的深蓝渐变欢迎横幅、更柔和的浅灰背景、圆角按钮和卡片描边统一优化。\n• 保留 v6.0.0 全部功能：四榜中英双语九宫格、项目动态中心、启动更新提示、SHA256 校验与一键自更新。"
+  "version": "6.2.0",
+  "tag": "v6.2.0",
+  "sha256": "03479cf5d8ae545ce003ee992b6be8839758fb880d05edfa00a0b4dd7d180011",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.2.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.2.0",
+  "notes": "GitHubHelper v6.2.0 分页与卡片内滚动版\n\n• 发现开源卡片外框尺寸完全统一：300×188，不再忽高忽低。\n• 每张卡片拥有独立可滚动文字视口：鼠标悬停在哪张卡片上，滚轮就只滚动那张卡片内部的名称、英文原文和中文介绍；右侧有细滚动条，底部显示“滚轮查看全文”或“全文已显示”。\n• 卡片内容到顶或到底后，继续滚动会自然带动外层榜单列表；鼠标在卡片间隙时直接滚动外层列表。\n• 四个榜单（总榜、月榜、周榜、日榜）每页 50 个项目，共 10 页，每个榜单可浏览前 500 名；提供上一页、下一页和 1–10 页码按钮，并缓存已加载页面。\n• 保持中英双语介绍、点击卡片复制到自己的仓库。\n• 隐私审计：公开发布物仅包含程序、源代码、手册与更新元数据，不包含本机 gh-config、settings、项目仓库、日志、Token 或私钥；公开源码中的测试示例已改为通用示例名称。\n• 保留 v6.1.0 的模板卡白条修复、便携 gh-config 账号切换修复、更新提示、SHA256 校验和精致化界面。"
 }
