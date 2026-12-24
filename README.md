@@ -6,7 +6,7 @@
 
 请到 [Releases](https://github.com/lccy5597-max/GitHubHelper/releases/latest) 下载最新版 `GitHubHelper.exe`。
 
-当前版本：**v6.0.0**
+当前版本：**v6.1.0**（体验修复版：榜单完整显示与滚轮滚动、新建项目模板卡修复、账号切换修复、界面精致化）
 
 ## 主要功能
 
@@ -23,7 +23,11 @@
 
 ## 更新机制
 
-程序读取本仓库根目录的 [`version.json`](version.json)，与当前版本比较。新版本发布在 GitHub Releases，文件名为 `GitHubHelper.exe`。一键更新会先校验元数据里的 SHA256，再通过临时更新器替换旧 EXE 并重启。
+程序读取本仓库根目录的 [`version.json`](version.json)，与当前版本比较。新版本发布在 GitHub Releases，文件名为 `GitHubHelper.exe`。一键更新会先校验元数据里的 SHA256，再通过临时更新器替换旧 EXE 并重启。已安装 v6.0.0 的用户启动后会收到 v6.1.0 更新提示，可直接一键更新。
+
+## 便携配置说明
+
+为避免受限环境下系统默认 `AppData\Roaming\GitHub CLI\hosts.yml` 不可写导致切换账号失败，程序会在 EXE 同目录创建 `gh-config`，复制账号列表与客户端设置并让内置 `gh` 命令使用它。登录令牌仍保存在 Windows 凭据管理器（钥匙串），`gh-config` 中只有用户名与普通配置，不含密码、Token 或私钥。
 
 ## 安全与边界
 
