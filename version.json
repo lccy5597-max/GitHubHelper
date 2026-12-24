@@ -1,7 +1,7 @@
 {
   "version": "6.0.0",
   "tag": "v6.0.0",
-  "sha256": "75fa163e68f48a074ec7b9b9a861270e897a271406a5d1fa30e2199090348294",
+  "sha256": "db10f3ebe486415bff456fa8c39a9a46238fb2ad40ccf7afc0ceb362c4cc63f3",
   "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.0.0/GitHubHelper.exe",
   "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.0.0",
   "notes": "GitHubHelper v6.0.0\n\n• 发现开源：总榜、月榜、周榜、日榜全部改为中英双语九宫格，每个榜单显示前 9 名；卡片只显示项目名称、英文原文和中文介绍。\n• 新增项目动态：查看自己公开仓库的 Star、Fork、Watch、开放 Issue/PR、近14天克隆统计，以及 Issue、Pull Request、最新评论反馈；可手动刷新或开启每60秒自动检查，点击条目跳转 GitHub。\n• 新增版本更新：启动自动检查 GitHub 新版本，发现更新弹窗提示；支持查看更新说明、打开发布页，以及下载、SHA256校验、自动替换并重启的一键更新。\n• 模块按操作顺序重排：首页→联网与安装→账号与联网→新建项目→项目与推送→发现开源→项目动态→智能体协作→GitHub命令→版本更新。\n• 保留代理/VPN与直连双模式、两份内嵌手动指南、Git命令九宫格、DeepSeek Harness/Codex等智能体协作和低内存优化。"
