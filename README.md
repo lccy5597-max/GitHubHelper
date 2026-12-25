@@ -6,7 +6,7 @@
 
 请到 [Releases](https://github.com/lccy5597-max/GitHubHelper/releases/latest) 下载最新版 `GitHubHelper.exe`。
 
-当前版本：**v6.9.0**（浏览器前台直达修复版：「打开发布页」直达 `releases/latest` 下载页并主动把可见 Chrome/GitHub 页面切到前台；新增 Windows Shell COM 启动回退。保留开源卡片左键直达、隐私守护与松墨黄铜视觉）
+当前版本：**v7.0.0**（管理员令牌启动版：EXE 内嵌 `requireAdministrator` 清单，双击时由 Windows 请求 UAC 提权后自动以管理员身份运行，使默认浏览器可在正常桌面令牌下显示可见窗口并直达 GitHub 下载页。保留开源卡片左键直达、隐私守护与松墨黄铜视觉）
 
 ## 主要功能
 
@@ -27,6 +27,15 @@
 - 在受限的桌面子进程环境中，Chrome 的 crashpad 组件无法访问父进程而自行退出；旧版仍把这个返回值当作成功，所以只写了一条“成功”日志，界面看起来毫无反应。
 - v6.6.0 改为检查前台窗口与新出现的可见浏览器窗口（Chrome/Edge/Brave/Opera 的 `Chrome_WidgetWin`、Firefox 的 `MozillaWindowClass`、IE 的 `IEFrame`）；只有确认窗口可见才报告成功。
 - 无法确认时，约 4 秒内自动显示应用内发布中心作为可靠备用入口，并如实记录失败日志与已复制的链接。正常桌面会话仍优先调用系统默认浏览器。
+
+## v7.0.0：管理员身份启动与 SmartScreen 说明
+
+- **双击即提权**：程序通过 `app.manifest` 声明 `requestedExecutionLevel level="requireAdministrator"`。双击 `GitHubHelper.exe` 后 Windows 会弹出 UAC 询问，选择「是」即以管理员身份运行，不需要再右键「以管理员身份运行」。
+- **为什么需要管理员**：在受自动化/作业对象限制的普通令牌子进程里，Chrome/Edge 的 crashpad 会因 `OpenProcess: 拒绝访问` 退出；用户实测以管理员身份启动后浏览器可以正常显示并跳转，因此 v7.0.0 自动申请该令牌。
+- **SmartScreen 能不能彻底去掉**：没有商业 CA 签发的 Authenticode 代码签名证书就无法保证消除 SmartScreen 的“无法识别的应用”提示。这是签名与下载信誉问题，不是程序被报毒。当前本机没有可用代码签名证书，所以本版仍未签名。
+- **单次通过方法**：仅在核对 SHA256 与官方发布一致后，在 SmartScreen 点「更多信息 → 仍要运行」。从 GitHub 下载的副本带“来自互联网”标记，可在文件属性中勾选「解除锁定」或运行 `Unblock-File`。
+- **推荐直接使用桌面绿色版文件夹内的本地构建 EXE**：该文件没有来自互联网标记，不需要下载或解除锁定；哈希与线上发布一致。
+- **不要**关闭整个 SmartScreen/Defender 或给整个文件夹加排除项。自签名证书不能获得 SmartScreen 信誉，不建议安装自建信任根。
 - **运行日志**：位于左侧导航第 11 项，独立深色控制台实时显示运行记录，支持复制全部日志与清空；日志只保存在本次运行内存中，最多 2000 条，不写盘、不上传。
 
 ## 更新机制
