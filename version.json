@@ -1,8 +1,8 @@
 {
-  "version": "6.5.0",
-  "tag": "v6.5.0",
-  "sha256": "7d236f231f475c035f8a1fb1a7cacbdf582007ead1235c524c40415b36e31d4e",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.5.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.5.0",
-  "notes": "GitHubHelper v6.5.0 隐私守护与松墨黄铜新视觉版\n\n• 隐私守护：新建项目并同步、新建仓库并推送、改推已有仓库、应急推送前自动扫描将上传的受控文件；拦截 GitHub/云服务/API 令牌、私钥内容与私钥文件、硬编码密码、.env、.git-credentials、hosts.yml、GitHubHelper.settings、本机用户目录路径、邮箱与当前 GitHub 登录名。私有与公开仓库执行同一套严格检查，发现即阻止上传并列出文件位置（不显示密钥具体值）。\n• 明确边界：GitHub 仓库所属账号与 Git 提交作者元数据由 GitHub 机制生成，无法通过文件扫描隐藏；应用保护的是上传的文件内容，不能替代用户自行检查。\n• 打开发布页：改用 Windows ShellExecute 为主、Process.Start、cmd start、rundll32、explorer、注册表默认浏览器命令共六级回退，并写日志与页面状态；全部失败时自动复制链接并给出可操作提示。\n• 全新视觉：放弃蓝紫渐变与常见 AI 风，改为松墨绿、黄铜与暖象牙纸色的编辑设计风格；午夜松墨侧栏、松绿到黄铜徽标、几何黄铜细线欢迎横幅、更克制的圆角按钮和暖色卡片阴影。\n• 保留全部功能：左侧运行日志、账号同步项目动态、每页50个共10页双语卡片、悬停高亮、0.7秒滚轮边界停顿、延迟建页与后台检测。"
+  "version": "6.6.0",
+  "tag": "v6.6.0",
+  "sha256": "e82c63d280b6a3994cf73606f12f84dd23c9ab8f19b443503ff158ea900a5364",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.6.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.6.0",
+  "notes": "GitHubHelper v6.6.0 发布页可靠打开修复版\n\n• 修复打开发布页“只返回成功但没有浏览器窗口”：不再把 ShellExecute 返回值当作成功，而是检查前台窗口与新出现的可见浏览器窗口，只有真正看到浏览器窗口才报告成功。\n• 实测定位：在受限环境中 Chrome 子进程因 crashpad 无法访问父进程而自行退出，ShellExecute 仍返回大于 32 的成功值，导致旧版误报成功。\n• 保留 Windows ShellExecute、注册表默认浏览器直接新窗口、Process.Start、cmd start、rundll32、explorer 多级尝试，并避免受限环境重复拉起隐藏进程。\n• 新增内置「GitHubHelper 发布中心」可靠备用入口：若等待后仍没有可见浏览器窗口，点击后约 4 秒内自动弹出应用内发布中心，展示项目介绍、项目主页、Releases 下载地址与当前版本；可重试打开项目主页、打开发布下载页、一键复制项目链接并看到状态反馈。\n• 日志如实记录无法自动打开默认浏览器及链接已复制，不再显示虚假的成功。\n• 保留 v6.5.0 全部隐私守护、松墨黄铜暖纸视觉、运行日志、账号同步与卡片滚轮功能。"
 }
