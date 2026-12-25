@@ -6,7 +6,7 @@
 
 请到 [Releases](https://github.com/lccy5597-max/GitHubHelper/releases/latest) 下载最新版 `GitHubHelper.exe`。
 
-当前版本：**v6.8.0**（发布页直连下载修复版：「打开发布页」直接打开 GitHub Releases 最新正式版下载页 `releases/latest`；保留开源卡片左键直达原项目、隐私守护与松墨黄铜视觉）
+当前版本：**v6.9.0**（浏览器前台直达修复版：「打开发布页」直达 `releases/latest` 下载页并主动把可见 Chrome/GitHub 页面切到前台；新增 Windows Shell COM 启动回退。保留开源卡片左键直达、隐私守护与松墨黄铜视觉）
 
 ## 主要功能
 
@@ -19,7 +19,7 @@
 - **项目动态**：查看当前激活账号公开仓库的 Star、Fork、Watch、开放 Issue/PR、近 14 天克隆统计、Issues、Pull Requests 与最新评论反馈；可开启每 60 秒自动检查。切换账号后会自动清空旧账号缓存，下次进入重新读取新账号的公开仓库。
 - **智能体协作**：生成中文项目交接卡，启动 DeepSeek Harness、Codex、Claude Code、GitHub Copilot CLI。
 - **GitHub 命令**：教程里 9 个高频 Git / GitHub 命令九宫格，点击复制。
-- **版本更新**：启动检查新版、提示更新、「打开发布页」直接打开 GitHub 发布下载页 `https://github.com/lccy5597-max/GitHubHelper/releases/latest`（自动定位最新正式版，可查看更新说明并下载 EXE）。在正常桌面会话中调用默认浏览器并确认真正出现可见浏览器窗口；若当前受限环境阻止浏览器启动，会自动打开内置「GitHubHelper 发布中心」，优先展示并可复制下载页地址、重试打开下载页。下载后 SHA256 校验并一键替换重启。
+- **版本更新**：启动检查新版、提示更新、「打开发布页」直接打开 GitHub 发布下载页 `https://github.com/lccy5597-max/GitHubHelper/releases/latest`（自动定位最新正式版，可查看更新说明并下载 EXE）。确认可见浏览器窗口后，主动调用 `ShowWindow + SetForegroundWindow` 把 GitHub 页面切到前台；若浏览器已停留在 GitHub 页面也会直接带到前台，不再误弹备用中心。新增 Windows Shell COM（`Shell.Application.ShellExecute`）由资源管理器外壳启动默认浏览器新窗口的回退通道。若所有通道都确实无法显示浏览器，才打开内置发布中心兜底。下载后 SHA256 校验并一键替换重启。
 
 ## 为什么旧版点了没反应
 
