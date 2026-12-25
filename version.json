@@ -1,8 +1,8 @@
 {
-  "version": "6.6.0",
-  "tag": "v6.6.0",
-  "sha256": "e82c63d280b6a3994cf73606f12f84dd23c9ab8f19b443503ff158ea900a5364",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.6.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.6.0",
-  "notes": "GitHubHelper v6.6.0 发布页可靠打开修复版\n\n• 修复打开发布页“只返回成功但没有浏览器窗口”：不再把 ShellExecute 返回值当作成功，而是检查前台窗口与新出现的可见浏览器窗口，只有真正看到浏览器窗口才报告成功。\n• 实测定位：在受限环境中 Chrome 子进程因 crashpad 无法访问父进程而自行退出，ShellExecute 仍返回大于 32 的成功值，导致旧版误报成功。\n• 保留 Windows ShellExecute、注册表默认浏览器直接新窗口、Process.Start、cmd start、rundll32、explorer 多级尝试，并避免受限环境重复拉起隐藏进程。\n• 新增内置「GitHubHelper 发布中心」可靠备用入口：若等待后仍没有可见浏览器窗口，点击后约 4 秒内自动弹出应用内发布中心，展示项目介绍、项目主页、Releases 下载地址与当前版本；可重试打开项目主页、打开发布下载页、一键复制项目链接并看到状态反馈。\n• 日志如实记录无法自动打开默认浏览器及链接已复制，不再显示虚假的成功。\n• 保留 v6.5.0 全部隐私守护、松墨黄铜暖纸视觉、运行日志、账号同步与卡片滚轮功能。"
+  "version": "6.7.0",
+  "tag": "v6.7.0",
+  "sha256": "e246ba7d55d95bab98fbb7c944d5fd83b4f309908da46eba9f00a0628f5f6c49",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.7.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.7.0",
+  "notes": "GitHubHelper v6.7.0 开源卡片直达原项目版\n\n• 修复「发现开源」卡片左键行为：现在直接打开这张卡片对应的原开源仓库 GitHub 地址，而不是弹出复制到我的仓库对话框。榜单与搜索结果全部生效。\n• 地址优先使用 GitHub API 返回的仓库 html_url，缺失时才按 owner/repo 拼接；只接受 http/https，并经过真实可见浏览器确认。\n• 受限环境无法显示浏览器窗口时，自动复制该原项目地址并弹出可见提示，不再无反应。\n• 卡片底栏改为「打开原项目 ↗」；右键卡片可选择「打开原项目主页」或「复制到我的仓库…」，保留独立复制高级功能。\n• 同步更新页面副标题、搜索状态、无中文导读提示与文档。保留全部隐私守护、松墨黄铜视觉、日志、账号同步与卡片滚轮规则。"
 }
