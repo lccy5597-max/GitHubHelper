@@ -1,8 +1,8 @@
 {
-  "version": "6.9.0",
-  "tag": "v6.9.0",
-  "sha256": "6c42309d541a2ac35301013a531b695dadc67c9d8d8cf4a881561c0181ddaece",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.9.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.9.0",
-  "notes": "GitHubHelper v6.9.0 浏览器前台直达修复版\n\n• 修复点击「打开发布页」后只记录成功但浏览器没有切到前台的问题：确认可见浏览器窗口后，主动调用 ShowWindow + SetForegroundWindow 将 GitHub 页面带到前台。\n• 真实验证：v6.9.0 最终 EXE 用真实鼠标点击「打开发布页」，点击前前台是 GitHubHelper；约 366 毫秒后前台变为「Release GitHubHelper · 发布页直连下载修复版 · lccy5597-max/GitHubHelper - Google Chrome」，持续保持。页面状态变绿「已在系统默认浏览器打开 GitHub 发布下载页。」，运行日志记录已确认可见浏览器。\n• 新增 Windows Shell COM（Shell.Application.ShellExecute）回退通道，由资源管理器外壳启动默认浏览器新窗口；同时识别已停留在 GitHub 页面的可见浏览器并直接带到前台，不再误弹备用中心。\n• 保留 ShellExecute、COM、注册表默认浏览器、Process.Start、cmd、rundll32、explorer 多级回退。\n• 保留 v6.8.0 直连 releases/latest 下载页、v6.7.0 开源卡片左键直达、v6.5/v6.6 隐私守护与松墨黄铜视觉等全部功能。"
+  "version": "7.0.0",
+  "tag": "v7.0.0",
+  "sha256": "8d47c9441183bed01e77285cab60144e179a68b7403491db72571f2473a5a1b7",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v7.0.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v7.0.0",
+  "notes": "GitHubHelper v7.0.0 管理员令牌启动版\n\n• 嵌入 requireAdministrator 应用清单：双击 GitHubHelper.exe 时由 Windows 弹出 UAC「是否允许此应用对你的设备进行更改」，选择「是」后程序即以管理员身份运行，不再需要手动右键「以管理员身份运行」。\n• 用户实测以管理员身份运行时，默认浏览器可在正常桌面令牌下显示可见窗口，「打开发布页」可跳转 GitHub 下载页；本版让每次正常启动自动获得该权限。\n• 目标仍为 https://github.com/lccy5597-max/GitHubHelper/releases/latest，自动定位最新正式版。\n• SmartScreen 说明：程序没有商业 CA 代码签名证书，Windows 可能对从网上下载的副本提示未知应用；这是签名信誉问题，不是病毒。可在提示中点「更多信息 → 仍要运行」，或直接使用桌面绿色版文件夹中的本地构建 EXE（无来自互联网标记）。不建议关闭 Defender 或 SmartScreen。\n• 保留全部既有功能：发布页直达、开源卡片左键直达、右键复制、隐私守护、松墨黄铜视觉、日志与滚轮规则。"
 }
