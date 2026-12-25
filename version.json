@@ -1,8 +1,8 @@
 {
-  "version": "6.7.0",
-  "tag": "v6.7.0",
-  "sha256": "e246ba7d55d95bab98fbb7c944d5fd83b4f309908da46eba9f00a0628f5f6c49",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.7.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.7.0",
-  "notes": "GitHubHelper v6.7.0 开源卡片直达原项目版\n\n• 修复「发现开源」卡片左键行为：现在直接打开这张卡片对应的原开源仓库 GitHub 地址，而不是弹出复制到我的仓库对话框。榜单与搜索结果全部生效。\n• 地址优先使用 GitHub API 返回的仓库 html_url，缺失时才按 owner/repo 拼接；只接受 http/https，并经过真实可见浏览器确认。\n• 受限环境无法显示浏览器窗口时，自动复制该原项目地址并弹出可见提示，不再无反应。\n• 卡片底栏改为「打开原项目 ↗」；右键卡片可选择「打开原项目主页」或「复制到我的仓库…」，保留独立复制高级功能。\n• 同步更新页面副标题、搜索状态、无中文导读提示与文档。保留全部隐私守护、松墨黄铜视觉、日志、账号同步与卡片滚轮规则。"
+  "version": "6.8.0",
+  "tag": "v6.8.0",
+  "sha256": "d7b513f77a1b72d4d6e41a60a97c21c1303588b815e5a8e9cc84e912db629af8",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.8.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.8.0",
+  "notes": "GitHubHelper v6.8.0 发布页直连下载修复版\n\n• 「打开发布页」现在直接指向 GitHub 发布下载页 https://github.com/lccy5597-max/GitHubHelper/releases/latest（自动定位最新正式版，可看更新说明并下载 EXE），不再只打开项目主页。\n• 重写后的主程序已写回原 GitHubHelper.exe，不再只有另一个版本号文件；旧进程锁定问题已解除。\n• 说明：在受限的自动化子进程环境中 Chromium 浏览器会因 crashpad/OpenProcess 被拒绝而无法显示窗口，此时会弹出内置发布中心作为兜底；从资源管理器直接双击 GitHubHelper.exe 的正常桌面会话中会直接调用默认浏览器打开下载页。\n• 内置发布中心同步改为优先显示与复制 releases/latest 下载地址，可重试打开下载页、打开项目主页、复制下载链接。\n• 保留 v6.7.0 开源卡片左键直达原项目、右键复制到我的仓库，以及 v6.5/v6.6 的隐私守护、松墨黄铜视觉、日志、账号同步与卡片滚轮功能。"
 }
