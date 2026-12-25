@@ -1,8 +1,8 @@
 {
-  "version": "6.8.0",
-  "tag": "v6.8.0",
-  "sha256": "d7b513f77a1b72d4d6e41a60a97c21c1303588b815e5a8e9cc84e912db629af8",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.8.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.8.0",
-  "notes": "GitHubHelper v6.8.0 发布页直连下载修复版\n\n• 「打开发布页」现在直接指向 GitHub 发布下载页 https://github.com/lccy5597-max/GitHubHelper/releases/latest（自动定位最新正式版，可看更新说明并下载 EXE），不再只打开项目主页。\n• 重写后的主程序已写回原 GitHubHelper.exe，不再只有另一个版本号文件；旧进程锁定问题已解除。\n• 说明：在受限的自动化子进程环境中 Chromium 浏览器会因 crashpad/OpenProcess 被拒绝而无法显示窗口，此时会弹出内置发布中心作为兜底；从资源管理器直接双击 GitHubHelper.exe 的正常桌面会话中会直接调用默认浏览器打开下载页。\n• 内置发布中心同步改为优先显示与复制 releases/latest 下载地址，可重试打开下载页、打开项目主页、复制下载链接。\n• 保留 v6.7.0 开源卡片左键直达原项目、右键复制到我的仓库，以及 v6.5/v6.6 的隐私守护、松墨黄铜视觉、日志、账号同步与卡片滚轮功能。"
+  "version": "6.9.0",
+  "tag": "v6.9.0",
+  "sha256": "6c42309d541a2ac35301013a531b695dadc67c9d8d8cf4a881561c0181ddaece",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.9.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.9.0",
+  "notes": "GitHubHelper v6.9.0 浏览器前台直达修复版\n\n• 修复点击「打开发布页」后只记录成功但浏览器没有切到前台的问题：确认可见浏览器窗口后，主动调用 ShowWindow + SetForegroundWindow 将 GitHub 页面带到前台。\n• 真实验证：v6.9.0 最终 EXE 用真实鼠标点击「打开发布页」，点击前前台是 GitHubHelper；约 366 毫秒后前台变为「Release GitHubHelper · 发布页直连下载修复版 · lccy5597-max/GitHubHelper - Google Chrome」，持续保持。页面状态变绿「已在系统默认浏览器打开 GitHub 发布下载页。」，运行日志记录已确认可见浏览器。\n• 新增 Windows Shell COM（Shell.Application.ShellExecute）回退通道，由资源管理器外壳启动默认浏览器新窗口；同时识别已停留在 GitHub 页面的可见浏览器并直接带到前台，不再误弹备用中心。\n• 保留 ShellExecute、COM、注册表默认浏览器、Process.Start、cmd、rundll32、explorer 多级回退。\n• 保留 v6.8.0 直连 releases/latest 下载页、v6.7.0 开源卡片左键直达、v6.5/v6.6 隐私守护与松墨黄铜视觉等全部功能。"
 }
