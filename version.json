@@ -1,8 +1,8 @@
 {
-  "version": "6.4.0",
-  "tag": "v6.4.0",
-  "sha256": "674e642c62625f1105fed7598dd45cd63fe5f8779e1ee8a5ad7da99a8cba7c7a",
-  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.4.0/GitHubHelper.exe",
-  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.4.0",
-  "notes": "GitHubHelper v6.4.0 日志与协同体验版\n\n• 运行记录从底部移到左侧导航第 11 项「运行日志」：独立深色控制台，实时汇总启动、环境检测、账号切换、榜单加载、项目动态与更新记录；支持复制全部日志、清空日志，最多保留最近 2000 条，仅保存在内存、不写盘、不上传。\n• 修复切换账号后项目动态不同步：激活账号变化时自动清空旧账号仓库缓存并重置项目动态；下次打开会用新账号重新读取公开仓库。页面新增当前账号标签。\n• 卡片滚轮新逻辑：内容已完整显示的卡片不拦截滚轮，直接滚动外层；内容未显示完的卡片先把内部文字滚到边界，到达边界后约 0.7 秒停顿窗口内继续滚轮只停住不动，停顿结束后继续滚轮才由外层页面接管。底部会显示“已到文末 · 稍停再滚翻页”或“已到开头 · 稍停再滚翻页”。\n• 保留每页 50 个、共 10 页、中英双语固定卡片、悬停高亮、延迟建页、后台检测、字体缓存等全部功能。"
+  "version": "6.5.0",
+  "tag": "v6.5.0",
+  "sha256": "7d236f231f475c035f8a1fb1a7cacbdf582007ead1235c524c40415b36e31d4e",
+  "download_url": "https://github.com/lccy5597-max/GitHubHelper/releases/download/v6.5.0/GitHubHelper.exe",
+  "release_url": "https://github.com/lccy5597-max/GitHubHelper/releases/tag/v6.5.0",
+  "notes": "GitHubHelper v6.5.0 隐私守护与松墨黄铜新视觉版\n\n• 隐私守护：新建项目并同步、新建仓库并推送、改推已有仓库、应急推送前自动扫描将上传的受控文件；拦截 GitHub/云服务/API 令牌、私钥内容与私钥文件、硬编码密码、.env、.git-credentials、hosts.yml、GitHubHelper.settings、本机用户目录路径、邮箱与当前 GitHub 登录名。私有与公开仓库执行同一套严格检查，发现即阻止上传并列出文件位置（不显示密钥具体值）。\n• 明确边界：GitHub 仓库所属账号与 Git 提交作者元数据由 GitHub 机制生成，无法通过文件扫描隐藏；应用保护的是上传的文件内容，不能替代用户自行检查。\n• 打开发布页：改用 Windows ShellExecute 为主、Process.Start、cmd start、rundll32、explorer、注册表默认浏览器命令共六级回退，并写日志与页面状态；全部失败时自动复制链接并给出可操作提示。\n• 全新视觉：放弃蓝紫渐变与常见 AI 风，改为松墨绿、黄铜与暖象牙纸色的编辑设计风格；午夜松墨侧栏、松绿到黄铜徽标、几何黄铜细线欢迎横幅、更克制的圆角按钮和暖色卡片阴影。\n• 保留全部功能：左侧运行日志、账号同步项目动态、每页50个共10页双语卡片、悬停高亮、0.7秒滚轮边界停顿、延迟建页与后台检测。"
 }
